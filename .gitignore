@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+notebook_executed.ipynb
+
+# Data + outputs are committed for one-click reproducibility.
+# Uncomment the next lines if the dataset license requires they be excluded.
+# data/*.csv
+# outputs/*.joblib
+# outputs/*.png
+# outputs/*.csv
+# outputs/*.json
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+.claude/
+
+# pytest
+.pytest_cache/

@@ -1,0 +1,52 @@
+{
+  "best_model": "GradientBoosting",
+  "best_params": {
+    "subsample": 0.7,
+    "n_estimators": 300,
+    "min_samples_leaf": 1,
+    "max_depth": 5,
+    "learning_rate": 0.1
+  },
+  "cv_f1_macro": 0.85513347527598,
+  "val_table": [
+    {
+      "model": "GradientBoosting",
+      "val_acc": 0.9032258064516129,
+      "val_f1_w": 0.9002454417952315,
+      "val_f1_m": 0.8497670807453417,
+      "cv_f1_m": 0.85513347527598
+    },
+    {
+      "model": "RandomForest",
+      "val_acc": 0.8709677419354839,
+      "val_f1_w": 0.8773755938984746,
+      "val_f1_m": 0.8309108527131783,
+      "cv_f1_m": 0.8125418161455219
+    },
+    {
+      "model": "SVM_RBF",
+      "val_acc": 0.8870967741935484,
+      "val_f1_w": 0.8850289495450786,
+      "val_f1_m": 0.8260073260073261,
+      "cv_f1_m": 0.8973786558269318
+    }
+  ],
+  "test": {
+    "accuracy_mean": 0.9045873015873019,
+    "accuracy_ci95": [
+      0.8253968253968254,
+      0.9682539682539683
+    ],
+    "f1_macro_mean": 0.8096710430527893,
+    "f1_macro_ci95": [
+      0.6028066092404327,
+      0.9529601275917066
+    ]
+  },
+  "classes": [
+    "Critical",
+    "High",
+    "Low",
+    "Medium"
+  ]
+}

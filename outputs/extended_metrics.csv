@@ -1,0 +1,11 @@
+Metric,Value
+Accuracy,0.9048
+F1 weighted,0.8984
+F1 macro,0.8251
+F2 macro,0.807
+Precision macro,0.8879
+Recall macro,0.8008
+AUC-ROC (OvR),0.9843
+AUC-PR (OvR),0.9374
+Cohen's kappa,0.7684
+MCC,0.7749

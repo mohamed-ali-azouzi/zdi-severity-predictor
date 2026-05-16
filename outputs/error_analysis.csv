@@ -1,0 +1,7 @@
+test_idx,true,predicted,confidence,vendor,year,len_words,description
+27,High,Medium,0.9999828876431225,paessler,2024,10,paessler prtg network monitor cross site scripting authentication bypass vulnerability
+39,Medium,High,0.9996954209374331,tp-link,2024,12,tp link omada er605 access control command injection remote code execution vulnerability
+47,Critical,High,0.9996800906928144,linux,2024,11,linux kernel ksmbd chained request improper input validation information disclosure vulnerability
+48,Critical,Low,0.7584055958604872,linux,2024,12,linux kernel ksmbd mech token out of bounds read information disclosure vulnerability
+35,Medium,High,0.738852185070932,apache,2024,8,apache ofbiz createregister error message information disclosure vulnerability
+55,Medium,High,0.6054445190934575,oracle,2024,13,oracle virtualbox web service exposure of resource to wrong sphere information disclosure vulnerability

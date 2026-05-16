@@ -1,0 +1,11 @@
+Top-10 -- GradientBoosting,|SHAP| -- GradientBoosting,Top-10 -- RandomForest,|SHAP| -- RandomForest
+text__read information,0.0307,text__parsing,0.021
+text__pwn2own,0.0164,text__disclosure vulnerability,0.0176
+text__manager,0.014,text__file,0.0171
+text__type confusion,0.0062,text__file parsing,0.0152
+text__cgi,0.0053,text__disclosure,0.0148
+text__information disclosure,0.0048,text__remote code,0.0147
+cat__vendor_norm_google,0.0046,text__information disclosure,0.0142
+text__inductive,0.0039,num__has_info_disclosure,0.0139
+cat__vendor_norm_adobe,0.0037,text__information,0.0134
+text__free,0.0029,text__remote,0.0132

@@ -1,0 +1,5 @@
+Model,Val Acc,Test Acc,Precision,Recall,F1 (W),F1 (M)
+Random Forest,0.871,0.9048,0.9012,0.9048,0.9015,0.8507
+SVM (Linear),0.8871,0.9048,0.912,0.9048,0.9001,0.8054
+Logistic Regression,0.9032,0.8571,0.8675,0.8571,0.8329,0.6691
+Gradient Boosting,0.8226,0.8254,0.8447,0.8254,0.8316,0.7468
