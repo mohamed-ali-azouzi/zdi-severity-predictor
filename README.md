@@ -35,7 +35,7 @@ Bootstrap 95 % CI on test (no-CVSS, tuned model) reported in
 ## 3. Quickstart
 
 ```bash
-git clone <repo-url>
+git clone mohamed-ali-poly/zdi-severity-predictor
 cd zdi-severity-predictor
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -89,6 +89,4 @@ pytest tests/ -v
 }
 ```
 
-## 8. License
 
-For academic use. See `LICENSE` (TBD).
