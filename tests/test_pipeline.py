@@ -91,6 +91,21 @@ def test_explanation_returns_top_features(predictor):
     assert len(expl["top_features"]) == 5
 
 
+def test_explanation_depends_on_the_advisory(predictor):
+    # Regression: a single advisory used to be its own SHAP background, so every
+    # value was 0 and all advisories got the same alphabetical "top features".
+    xss, overread = (predictor.explain([{
+        "Description":        text,
+        "AFFECTED VENDOR(S)": "Adobe",
+        "PUBLISHED":          "2024-03-15",
+    }], top_k=5)[0]["top_features"] for text in (
+        "Cross-Site Scripting Vulnerability",
+        "Out-Of-Bounds Read Information Disclosure Vulnerability",
+    ))
+    assert xss != overread
+    assert any("xss" in f or "scripting" in f or "site" in f for f in xss)
+
+
 # ── Saved artifacts ────────────────────────────────────────────────────────
 def test_phase4_summary_exists():
     p = OUT / "phase4_summary.json"

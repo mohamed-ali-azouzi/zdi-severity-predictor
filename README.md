@@ -14,12 +14,14 @@ assigned. Built on the ZDI 2024 disclosure dataset.
 
 | Stage | Test Accuracy | Macro F1 |
 |---|---|---|
-| Text-only TF-IDF (Exp 3) | ~0.83 | ~0.55 |
-| **Dual-input** (text + metadata, Exp 2) | **~0.91** | **~0.73** |
-| Full features (with CVSS — leakage upper bound, Exp 1) | ~1.00 | ~1.00 |
+| Text-only TF-IDF (Exp 3, best: Random Forest) | 0.905 | 0.851 |
+| **Dual-input** (text + metadata, Exp 2, best: Gradient Boosting) | **0.952** | **0.933** |
+| Dual-input, tuned on validation — the model in the demo | 0.905 | 0.825 |
+| Full features (with CVSS — leakage upper bound, Exp 1) | 1.000 | 1.000 |
 
-Bootstrap 95 % CI on test (no-CVSS, tuned model) reported in
-`outputs/phase4_summary.json`.
+The test set has only 63 advisories, so the uncertainty is wide: the tuned
+model's bootstrap 95 % CI is 0.83–0.97 for accuracy and 0.60–0.95 for macro F1
+(`outputs/phase4_summary.json`).
 
 ## 2. What's inside
 
@@ -35,20 +37,18 @@ Bootstrap 95 % CI on test (no-CVSS, tuned model) reported in
 ## 3. Quickstart
 
 ```bash
-git clone mohamed-ali-poly/zdi-severity-predictor
+git clone https://github.com/mohamed-ali-azouzi/zdi-severity-predictor.git
 cd zdi-severity-predictor
-python -m venv .venv && source .venv/bin/activate
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-# Drop your CSV here:
-mkdir -p data && cp <path>/zdi_2024.csv data/
+# Launch the demo (the trained model is included):
+streamlit run app.py
 
-# Run the full pipeline end-to-end:
+# Optional: re-run the full pipeline (the dataset is included in data/).
+# This regenerates everything in outputs/.
 jupyter nbconvert --to notebook --execute notebook.ipynb \
     --output notebook_executed.ipynb
-
-# Launch the demo:
-streamlit run app.py
 ```
 
 ## 4. Pipeline at a glance
@@ -88,5 +88,3 @@ pytest tests/ -v
   note   = {Supervisor: Prof. Salem Trabelsi}
 }
 ```
-
-

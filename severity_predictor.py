@@ -82,32 +82,29 @@ class SeverityPredictor(BaseEstimator, ClassifierMixin):
         Xt = self.preprocessor.transform(X).toarray()
         proba = self.predict_proba(X_raw)
         labels = self.label_encoder.inverse_transform(proba.argmax(axis=1))
-
-        # SHAP's TreeExplainer doesn't support multiclass GradientBoostingClassifier;
-        # fall back to KernelExplainer in that case (and for any non-tree model).
-        is_multiclass_gbm = (
-            isinstance(self.model, GradientBoostingClassifier)
-            and len(getattr(self.model, "classes_", [])) > 2
-        )
-        if hasattr(self.model, "feature_importances_") and not is_multiclass_gbm:
-            try:
-                explainer = shap.TreeExplainer(self.model)
-            except Exception:
-                explainer = shap.KernelExplainer(
-                    self.model.predict_proba,
-                    shap.sample(Xt, min(30, len(Xt))),
+        top_class = proba.argmax(axis=1)
+        if isinstance(self.model, GradientBoostingClassifier) and self.model.estimators_.shape[1] > 1:
+            # TreeExplainer rejects multiclass GBMs, but each class score is just a
+            # sum of regression trees, so exact SHAP values are the sum over them.
+            sv = np.zeros((*Xt.shape, proba.shape[1]))
+            for k in np.unique(top_class):
+                sv[:, :, k] = self.model.learning_rate * sum(
+                    shap.TreeExplainer(tree).shap_values(Xt)
+                    for tree in self.model.estimators_[:, k]
                 )
+        elif hasattr(self.model, "feature_importances_"):
+            sv = shap.TreeExplainer(self.model).shap_values(Xt)
         else:
-            explainer = shap.KernelExplainer(
-                self.model.predict_proba,
-                shap.sample(Xt, min(30, len(Xt))),
-            )
-        sv = explainer.shap_values(Xt)
+            # Baseline = no tokens, no vendor, median metadata. Never use Xt itself:
+            # a record compared with itself has all-zero SHAP values.
+            sv = shap.KernelExplainer(
+                self.model.predict_proba, np.zeros((1, Xt.shape[1]))
+            ).shap_values(Xt)
         feature_names = self.preprocessor.get_feature_names_out()
 
         out = []
         for i, lbl in enumerate(labels):
-            cls_idx = int(proba[i].argmax())
+            cls_idx = int(top_class[i])
             sv_i = sv[cls_idx][i] if isinstance(sv, list) else sv[i, :, cls_idx]
             top = (pd.Series(sv_i, index=feature_names)
                      .abs().sort_values(ascending=False).head(top_k).index.tolist())

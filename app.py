@@ -126,7 +126,10 @@ with right:
     published = st.date_input("Published date", value=pd.Timestamp("2024-08-15"))
     top_k     = st.slider("Top features to display", 3, 10, 5)
 
-if st.button("🔍 Predict severity", type="primary", use_container_width=True):
+if st.button("🔍 Predict severity", type="primary", width="stretch"):
+    if not description.strip():
+        st.warning("Enter a vulnerability description first.")
+        st.stop()
     advisory = [{
         "Description":        description,
         "AFFECTED VENDOR(S)": vendor,
@@ -138,9 +141,10 @@ if st.button("🔍 Predict severity", type="primary", use_container_width=True):
     classes = list(predictor.label_encoder.classes_)
 
     color = PALETTE.get(pred, "#607d8b")
+    text_color = "black" if pred in ("High", "Medium") else "white"   # readable contrast
     st.markdown(
         f"<div style='padding:1rem;border-radius:8px;background:{color};"
-        f"color:white;text-align:center;font-size:1.6rem;font-weight:700;'>"
+        f"color:{text_color};text-align:center;font-size:1.6rem;font-weight:700;'>"
         f"Predicted severity: {pred}<br>"
         f"<span style='font-size:1rem;font-weight:400;'>"
         f"confidence: {proba.max():.1%}</span></div>",
