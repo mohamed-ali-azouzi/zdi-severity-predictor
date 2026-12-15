@@ -7,6 +7,8 @@ Loads:
     outputs/severity_predictor.joblib   (the SeverityPredictor from notebook §32)
     outputs/zdi_train.csv               (vendor list for the dropdown)
 """
+import os
+
 import joblib
 import pandas as pd
 import streamlit as st
@@ -15,19 +17,24 @@ from severity_predictor import SeverityPredictor   # noqa: F401  (pickle resolut
 st.set_page_config(page_title="ZDI Severity Predictor", page_icon="🛡️", layout="wide")
 
 
+MODEL_PATH = "outputs/severity_predictor.joblib"
+TRAIN_PATH = "outputs/zdi_train.csv"
+
+
+# mtime is part of the cache key, so a retrained model is picked up after a deploy.
 @st.cache_resource
-def load_predictor():
-    return joblib.load("outputs/severity_predictor.joblib")
+def load_predictor(mtime):
+    return joblib.load(MODEL_PATH)
 
 
 @st.cache_data
-def load_vendor_list():
-    df = pd.read_csv("outputs/zdi_train.csv")
+def load_vendor_list(mtime):
+    df = pd.read_csv(TRAIN_PATH)
     return sorted(df["vendor_norm"].dropna().unique().tolist())
 
 
-predictor = load_predictor()
-vendors   = load_vendor_list()
+predictor = load_predictor(os.path.getmtime(MODEL_PATH))
+vendors   = load_vendor_list(os.path.getmtime(TRAIN_PATH))
 
 PALETTE = {"Critical": "#d32f2f", "High": "#f57c00",
            "Medium":   "#fbc02d", "Low":  "#388e3c"}
