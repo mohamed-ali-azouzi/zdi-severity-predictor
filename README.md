@@ -1,5 +1,7 @@
 # Zero-Day Vulnerability Severity Prediction
 
+**Live demo:** https://zdi-severity-predictor.streamlit.app
+
 **Authors:** Mohamed Ali Azouzi · Omar Allani
 **Supervisor:** Prof. Salem Trabelsi
 
