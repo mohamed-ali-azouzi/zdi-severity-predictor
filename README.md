@@ -16,14 +16,19 @@ assigned. Built on the ZDI 2024 disclosure dataset.
 
 | Stage | Test Accuracy | Macro F1 |
 |---|---|---|
-| Text-only TF-IDF (Exp 3, best: Random Forest) | 0.905 | 0.851 |
-| **Dual-input** (text + metadata, Exp 2, best: Gradient Boosting) | **0.952** | **0.933** |
-| Dual-input, tuned on validation — the model in the demo | 0.905 | 0.825 |
+| Text-only TF-IDF (Exp 3, best: Gradient Boosting) | 0.898 | 0.783 |
+| **Dual-input** (text + metadata, Exp 2, best: linear SVM) | **0.932** | **0.849** |
+| Dual-input, tuned on validation — the model in the demo | 0.898 | 0.748 |
 | Full features (with CVSS — leakage upper bound, Exp 1) | 1.000 | 1.000 |
 
-The test set has only 63 advisories, so the uncertainty is wide: the tuned
-model's bootstrap 95 % CI is 0.83–0.97 for accuracy and 0.60–0.95 for macro F1
-(`outputs/phase4_summary.json`).
+Always answering *High* would already score 0.729 accuracy, so macro F1 is the
+number to watch. The test set has only 59 advisories, so the uncertainty is
+wide: the demo model's bootstrap 95 % CI is 0.81–0.97 for accuracy and
+0.47–0.92 for macro F1 (`outputs/phase4_summary.json`). It finds only 2 of the
+5 *Critical* test advisories, so do not rely on it alone for triage.
+
+ZDI often reuses the same description for several advisories. The split keeps
+identical descriptions together, so no test description was seen in training.
 
 ## 2. What's inside
 
@@ -56,7 +61,7 @@ jupyter nbconvert --to notebook --execute notebook.ipynb \
 ## 4. Pipeline at a glance
 
 ```text
-raw CSV  →  EDA / cleaning  →  feature engineering  →  stratified 70/15/15 split
+raw CSV  →  EDA / cleaning  →  feature engineering  →  stratified, grouped ~70/15/15 split
         →  ColumnTransformer (TF-IDF + OneHot + RobustScaler)
         →  benchmark 9 sklearn models (3 experiments)
         →  RandomizedSearchCV + Optuna tuning  →  pick winner on validation

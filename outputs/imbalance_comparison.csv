@@ -1,4 +1,4 @@
 Strategy,Val Acc,Val F1 (W),Val F1 (M)
-SMOTE,0.8871,0.884,0.8195
-class_weight,0.8871,0.8809,0.8145
-Baseline,0.8871,0.8859,0.8101
+class_weight,0.8644,0.8416,0.7327
+SMOTE,0.8644,0.8263,0.7083
+Baseline,0.8475,0.8247,0.6946

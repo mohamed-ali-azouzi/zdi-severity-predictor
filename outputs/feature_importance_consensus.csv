@@ -1,42 +1,34 @@
 feature,mutual_info,shap,permutation,votes
-text__information disclosure,True,True,False,2
-text__read information,False,True,True,2
-text__wlavalancheservice stack,False,True,True,2
+text__disclosure,True,True,True,3
+text__parsing,True,True,True,3
+text__information disclosure,True,True,True,3
 text__pwn2own,False,True,True,2
-cat__vendor_norm_western digital,False,False,True,1
+text__disclosure vulnerability,True,False,True,2
+text__information,True,False,True,2
+text__vulnerability,True,False,True,2
+text__uncontrolled,False,True,True,2
+text__allegra,False,True,True,2
 cat__vendor_norm_allegra,False,False,True,1
-cat__vendor_norm_google,False,True,False,1
-cat__vendor_norm_wazuh,False,False,True,1
-cat__vendor_norm_adobe,False,True,False,1
-text__allegra,False,False,True,1
-num__published_month,False,False,True,1
-num__description_len_words,False,False,True,1
-cat__vendor_norm_x.org,False,False,True,1
 text__code,True,False,False,1
-text__autodesk autocad,False,True,False,1
-text__buffer overflow,False,True,False,1
-text__azure,False,False,True,1
-text__directory traversal,False,False,True,1
-text__disclosure,True,False,False,1
-text__execution,True,False,False,1
-text__disclosure vulnerability,True,False,False,1
-text__execution vulnerability,True,False,False,1
+text__canon imageclass,False,True,False,1
+text__escalation,False,True,False,1
 text__code execution,True,False,False,1
-text__directory,False,False,True,1
-text__cgi,False,True,False,1
-text__information,True,False,False,1
-text__inductive,False,True,False,1
-text__free,False,True,False,1
-text__input validation,False,True,False,1
-text__out of,True,False,False,1
-text__manager,False,True,False,1
-text__of,True,False,False,1
+text__avalanche wlavalancheservice,False,True,False,1
+num__published_month,False,True,False,1
+num__has_info_disclosure,False,False,True,1
+text__kernel ksmbd,False,False,True,1
+text__file,True,False,False,1
+text__execution,True,False,False,1
+text__execution vulnerability,True,False,False,1
+text__local,False,False,True,1
+text__ksmbd,False,False,True,1
+text__link dir,False,True,False,1
+text__link,False,True,False,1
 text__out,True,False,False,1
-text__pdf,False,False,True,1
-text__parsing,True,False,False,1
-text__overflow,False,True,False,1
+text__of,True,False,False,1
+text__ni labview,False,True,False,1
+text__read information,False,True,False,1
 text__remote,True,False,False,1
+text__reader acroform,False,True,False,1
+text__server,False,False,True,1
 text__remote code,True,False,False,1
-text__type confusion,False,True,False,1
-text__uncontrolled,False,False,True,1
-text__vulnerability,True,False,False,1

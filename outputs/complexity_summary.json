@@ -1,12 +1,12 @@
 {
-  "train_time_seconds": 3.072,
-  "train_throughput_rps": 94.4,
-  "artifact_total_mb": 6.289,
+  "train_time_seconds": 2.097,
+  "train_throughput_rps": 141.6,
+  "artifact_total_mb": 3.555,
   "inference_latency_ms": {
-    "p50": 19.041299999571493,
-    "p90": 20.99956000010934,
-    "p95": 21.736630000077636,
-    "p99": 29.91661800048856
+    "p50": 15.01520000056189,
+    "p90": 15.674920001038117,
+    "p95": 15.847225001016339,
+    "p99": 16.281728998328617
   },
-  "batch_speedup_x": 126.96
+  "batch_speedup_x": 171.8
 }

@@ -107,6 +107,13 @@ def test_explanation_depends_on_the_advisory(predictor):
 
 
 # ── Saved artifacts ────────────────────────────────────────────────────────
+def test_no_description_is_shared_between_splits():
+    # Regression: identical descriptions in train and test inflated the scores.
+    train, val, test = (set(pd.read_csv(OUT / f"zdi_{s}.csv")["description_clean"])
+                        for s in ("train", "val", "test"))
+    assert not (train & val or train & test or val & test)
+
+
 def test_phase4_summary_exists():
     p = OUT / "phase4_summary.json"
     assert p.exists()

@@ -1,358 +1,360 @@
 feature,perm_mean,perm_std
-text__read information,0.21243821842631389,0.04912530156369146
-text__azure,0.04539727064271251,0.013188503097983618
-text__uncontrolled,0.040868285135466136,0.016029860260985827
-text__pdf,0.031746031746031814,0.015873015873015903
-text__directory traversal,0.022175771088814574,0.00592672412156222
-text__directory,0.022175771088814574,0.00592672412156222
-num__description_len_words,0.015873015873015907,0.019440394783993516
-num__published_month,0.009055252445855595,0.031440633675810924
-cat__vendor_norm_allegra,0.007646475907345477,0.013420533386534548
-text__pwn2own,0.005291005291005302,0.013489469612679352
-text__allegra,0.003167967298402082,0.008076763536488016
-text__wlavalancheservice stack,0.001583983649201041,0.005926724121562221
-cat__vendor_norm_wazuh,0.0,0.0
-cat__vendor_norm_western digital,0.0,0.0
-cat__vendor_norm_x.org,0.0,0.0
-num__published_year,0.0,0.0
-text__3dm file,0.0,0.0
-text__3dm,0.0,0.0
-text__0day ashlar,0.0,0.0
-text__access,0.0,0.0
-text__autocad 3dm,0.0,0.0
-text__autocad catpart,0.0,0.0
-text__autocad model,0.0,0.0
-text__autocad stp,0.0,0.0
-text__autodesk,0.0,0.0
-text__autodesk autocad,0.0,0.0
-text__automation,0.0,0.0
-text__automation ignition,0.0,0.0
-text__avalanche,0.0,0.0
-text__avalanche wlavalancheservice,0.0,0.0
-text__avalanche wlinforailservice,0.0,0.0
-cat__vendor_norm_progress software,0.0,0.0
-cat__vendor_norm_rarlab,0.0,0.0
-cat__vendor_norm_sante,0.0,0.0
-cat__vendor_norm_schneider electric,0.0,0.0
-text__bounds write,0.0,0.0
-text__buffer,0.0,0.0
-text__buffer overflow,0.0,0.0
-text__bypass,0.0,0.0
-text__bypass vulnerability,0.0,0.0
-text__canon,0.0,0.0
-text__canon imageclass,0.0,0.0
-text__catpart,0.0,0.0
-text__catpart file,0.0,0.0
-text__central,0.0,0.0
-text__central cross,0.0,0.0
-text__centreon,0.0,0.0
-text__authentication,0.0,0.0
-text__authentication bypass,0.0,0.0
-text__authorization,0.0,0.0
-text__autocad,0.0,0.0
-text__code execution,0.0,0.0
-text__confusion,0.0,0.0
-text__confusion remote,0.0,0.0
-text__corruption,0.0,0.0
-text__corruption remote,0.0,0.0
-text__cross,0.0,0.0
-text__cross site,0.0,0.0
-text__dassault,0.0,0.0
-text__dassault syst,0.0,0.0
-text__data,0.0,0.0
-text__data remote,0.0,0.0
-text__dc,0.0,0.0
-text__based,0.0,0.0
-text__based buffer,0.0,0.0
-text__bounds,0.0,0.0
-text__bounds read,0.0,0.0
-text__denial,0.0,0.0
-text__denial of,0.0,0.0
-text__dereference,0.0,0.0
-text__deserialization,0.0,0.0
-text__deserialization of,0.0,0.0
-text__dir,0.0,0.0
-text__dir x3260,0.0,0.0
-text__doc,0.0,0.0
-text__doc object,0.0,0.0
-text__editor,0.0,0.0
-text__cgi,0.0,0.0
-text__cobalt,0.0,0.0
-text__cobalt stp,0.0,0.0
-text__code,0.0,0.0
-text__edrawings jt,0.0,0.0
-text__edrawings sat,0.0,0.0
-text__edrawings viewer,0.0,0.0
-text__enterprises,0.0,0.0
-text__escalation,0.0,0.0
-text__escalation vulnerability,0.0,0.0
-text__eval,0.0,0.0
-text__eval stack,0.0,0.0
-text__execution,0.0,0.0
-text__execution vulnerability,0.0,0.0
-text__exthdr,0.0,0.0
-text__femap,0.0,0.0
-text__femap model,0.0,0.0
-text__file,0.0,0.0
-text__dcs,0.0,0.0
-text__dcs 8300lhv2,0.0,0.0
-text__following local,0.0,0.0
-text__for,0.0,0.0
-text__for enterprises,0.0,0.0
-text__foxit,0.0,0.0
-text__foxit pdf,0.0,0.0
-text__free,0.0,0.0
-text__free information,0.0,0.0
-text__free remote,0.0,0.0
-text__heap,0.0,0.0
-text__heap based,0.0,0.0
-text__ignition,0.0,0.0
-text__imageclass,0.0,0.0
-text__imageclass mf753cdw,0.0,0.0
-text__improper,0.0,0.0
-text__edrawings,0.0,0.0
-text__edrawings ipt,0.0,0.0
-text__improper input,0.0,0.0
-text__inductive,0.0,0.0
-text__inductive automation,0.0,0.0
-text__injection,0.0,0.0
-text__injection remote,0.0,0.0
-text__input,0.0,0.0
-text__input validation,0.0,0.0
-text__integer,0.0,0.0
-text__ipt,0.0,0.0
-text__ipt file,0.0,0.0
-text__ivanti,0.0,0.0
-text__ivanti avalanche,0.0,0.0
-text__jt,0.0,0.0
-text__jt file,0.0,0.0
-text__file parsing,0.0,0.0
-text__following,0.0,0.0
-text__kernel,0.0,0.0
-text__kernel ksmbd,0.0,0.0
-text__kernel nft,0.0,0.0
-text__kofax,0.0,0.0
-text__kofax power,0.0,0.0
-text__ksmbd,0.0,0.0
-text__link,0.0,0.0
-text__link dcs,0.0,0.0
-text__link dir,0.0,0.0
-text__link following,0.0,0.0
-text__linux,0.0,0.0
-text__linux kernel,0.0,0.0
-text__local,0.0,0.0
-text__local privilege,0.0,0.0
-text__manager,0.0,0.0
-text__memory,0.0,0.0
-text__memory corruption,0.0,0.0
-text__mes,0.0,0.0
-text__mes edrawings,0.0,0.0
-text__mf753cdw,0.0,0.0
-text__micro,0.0,0.0
-text__micro apex,0.0,0.0
-text__micro mobile,0.0,0.0
-text__microsoft,0.0,0.0
-text__microsoft windows,0.0,0.0
-text__mobile,0.0,0.0
-text__mobile security,0.0,0.0
-text__model,0.0,0.0
-text__model file,0.0,0.0
-text__nft,0.0,0.0
-text__nft exthdr,0.0,0.0
-text__ni,0.0,0.0
-text__object,0.0,0.0
-text__objectreader,0.0,0.0
-text__objectreader deserialization,0.0,0.0
-text__of,0.0,0.0
-text__of bounds,0.0,0.0
-text__of service,0.0,0.0
-text__of untrusted,0.0,0.0
-text__oracle,0.0,0.0
-text__oracle virtualbox,0.0,0.0
-text__org,0.0,0.0
-text__org server,0.0,0.0
-text__out,0.0,0.0
-text__out of,0.0,0.0
-text__overflow,0.0,0.0
-text__overflow information,0.0,0.0
-text__overflow local,0.0,0.0
-text__overflow remote,0.0,0.0
-text__oxps,0.0,0.0
-text__oxps file,0.0,0.0
-text__parsing,0.0,0.0
-text__parsing heap,0.0,0.0
-text__parsing memory,0.0,0.0
-text__parsing out,0.0,0.0
-text__parsing stack,0.0,0.0
-text__parsing type,0.0,0.0
-text__parsing uninitialized,0.0,0.0
-text__parsing use,0.0,0.0
-text__access rights,0.0,0.0
-text__pdf file,0.0,0.0
-text__pdf oxps,0.0,0.0
-text__pdf pdf,0.0,0.0
-text__pdf reader,0.0,0.0
-text__pdf xchange,0.0,0.0
-text__pointer,0.0,0.0
-text__pointer dereference,0.0,0.0
-text__pointer remote,0.0,0.0
-text__power,0.0,0.0
-text__power pdf,0.0,0.0
-text__privilege,0.0,0.0
-text__privilege escalation,0.0,0.0
-text__pro,0.0,0.0
-text__pro dc,0.0,0.0
-text__prog,0.0,0.0
-text__prog cgi,0.0,0.0
-text__progress,0.0,0.0
-text__progress software,0.0,0.0
-cat__vendor_norm_softing,0.0,0.0
-text__pwn2own canon,0.0,0.0
-text__read,0.0,0.0
-cat__vendor_norm_solarwinds,0.0,0.0
-text__read remote,0.0,0.0
-text__reader,0.0,0.0
-text__reader acroform,0.0,0.0
-text__reader annotation,0.0,0.0
-text__reader doc,0.0,0.0
-text__reader u3d,0.0,0.0
-text__remote,0.0,0.0
-text__remote code,0.0,0.0
-text__request,0.0,0.0
-text__rights,0.0,0.0
-text__rights manager,0.0,0.0
-text__sat,0.0,0.0
-text__sat file,0.0,0.0
-text__scripting,0.0,0.0
-text__scripting remote,0.0,0.0
-text__scripting vulnerability,0.0,0.0
-text__security,0.0,0.0
-text__security for,0.0,0.0
-text__server,0.0,0.0
-text__service,0.0,0.0
-text__service vulnerability,0.0,0.0
-text__siemens,0.0,0.0
-text__siemens simcenter,0.0,0.0
-text__simcenter,0.0,0.0
-text__simcenter femap,0.0,0.0
-text__site,0.0,0.0
-text__site scripting,0.0,0.0
-text__sketchup,0.0,0.0
-text__sketchup skp,0.0,0.0
-text__skp,0.0,0.0
-text__skp file,0.0,0.0
-text__sldprt,0.0,0.0
-text__sldprt file,0.0,0.0
-text__software,0.0,0.0
-text__software telerik,0.0,0.0
-text__solarwinds,0.0,0.0
-text__solarwinds access,0.0,0.0
-text__sql,0.0,0.0
-text__sql injection,0.0,0.0
-text__stack,0.0,0.0
-text__stack based,0.0,0.0
-text__stp,0.0,0.0
-text__stp file,0.0,0.0
-text__syst,0.0,0.0
-text__syst mes,0.0,0.0
-text__telerik,0.0,0.0
-text__traversal,0.0,0.0
-text__traversal remote,0.0,0.0
-text__trend,0.0,0.0
-text__trend micro,0.0,0.0
-text__trimble,0.0,0.0
-text__trimble sketchup,0.0,0.0
-text__type,0.0,0.0
-text__type confusion,0.0,0.0
-text__u3d,0.0,0.0
-text__u3d file,0.0,0.0
-cat__vendor_norm_synology,0.0,0.0
-text__uninitialized,0.0,0.0
-text__uninitialized pointer,0.0,0.0
-text__uninitialized variable,0.0,0.0
-text__untrusted,0.0,0.0
-text__untrusted data,0.0,0.0
-text__use,0.0,0.0
-text__use after,0.0,0.0
-text__validation,0.0,0.0
-text__validation remote,0.0,0.0
-text__variable,0.0,0.0
-text__vellum,0.0,0.0
-text__vellum cobalt,0.0,0.0
-text__viewer,0.0,0.0
-text__viewer sat,0.0,0.0
-text__virtualbox,0.0,0.0
-text__vulnerability,0.0,0.0
-text__windows,0.0,0.0
-text__wlavalancheservice,0.0,0.0
-text__wlavalancheservice directory,0.0,0.0
-text__wlavalancheservice out,0.0,0.0
-cat__vendor_norm_tp-link,0.0,0.0
-text__wlinforailservice,0.0,0.0
-text__write,0.0,0.0
-text__write remote,0.0,0.0
-text__x3260,0.0,0.0
-text__x3260 prog,0.0,0.0
-text__xchange,0.0,0.0
-text__xchange editor,0.0,0.0
-cat__vendor_norm_adobe,0.0,0.0
-cat__vendor_norm_trend micro,0.0,0.0
-cat__vendor_norm_apple,0.0,0.0
-cat__vendor_norm_arista,0.0,0.0
-cat__vendor_norm_ashlar-vellum,0.0,0.0
-cat__vendor_norm_autodesk,0.0,0.0
-cat__vendor_norm_bentley,0.0,0.0
-cat__vendor_norm_canon,0.0,0.0
-cat__vendor_norm_centreon,0.0,0.0
-cat__vendor_norm_d-link,0.0,0.0
-cat__vendor_norm_dassault systèmes,0.0,0.0
-cat__vendor_norm_delta electronics,0.0,0.0
-cat__vendor_norm_eset,0.0,0.0
-cat__vendor_norm_foxit,0.0,0.0
-cat__vendor_norm_google,0.0,0.0
-cat__vendor_norm_inductive automation,0.0,0.0
-cat__vendor_norm_ivanti,0.0,0.0
-cat__vendor_norm_kofax,0.0,0.0
-cat__vendor_norm_lexmark,0.0,0.0
-cat__vendor_norm_linux,0.0,0.0
-cat__vendor_norm_microsoft,0.0,0.0
-cat__vendor_norm_ni,0.0,0.0
-cat__vendor_norm_ofono,0.0,0.0
-cat__vendor_norm_oracle,0.0,0.0
-cat__vendor_norm_pdf-xchange,0.0,0.0
-num__has_integer_overflow,0.0,0.0
-num__has_use_after_free,0.0,0.0
-num__has_heap,0.0,0.0
-num__has_buffer,0.0,0.0
-num__has_overflow,0.0,0.0
-num__has_xss,0.0,0.0
-num__has_sql,0.0,0.0
-num__has_injection,0.0,0.0
+text__server,0.055093022153492474,0.010246309372820053
+text__kernel ksmbd,0.05008265344211593,0.0
+text__ksmbd,0.05008265344211593,0.0
+text__pwn2own,0.04878823832631222,0.03032913830165057
+cat__vendor_norm_allegra,0.0467438098793082,0.012492808680062166
+text__allegra,0.0467438098793082,0.012492808680062166
+text__uncontrolled,0.043404966316500475,0.017024828479590266
+text__information disclosure,0.03882261801074794,0.016945363667995286
+num__has_info_disclosure,0.03817789153735407,0.0
+text__information,0.03817789153735407,0.0
+text__disclosure,0.03817789153735407,0.0
+text__disclosure vulnerability,0.03542105855655691,0.010315124486701705
+text__local,0.024590924711305456,0.02844341797202349
+text__vulnerability,0.022906734922412443,0.018703270744367496
+text__parsing,0.021789091045313267,0.03312041493731383
+num__description_len_words,0.01838252116220538,0.01500926567777226
+num__published_month,0.013619924515781178,0.022586089645904563
+text__code,0.007635578307470814,0.01527115661494163
+text__execution,0.007635578307470814,0.01527115661494163
+text__of,0.007635578307470814,0.01527115661494163
+text__execution vulnerability,0.007635578307470814,0.01527115661494163
+text__remote,0.007635578307470814,0.01527115661494163
+text__authentication,0.005950173898102233,0.015351676501020269
+text__directory traversal,0.005090385538313876,0.01297798759578648
+text__directory,0.005090385538313876,0.01297798759578648
+text__improper,0.005090385538313876,0.012977987595786483
+text__traversal,0.005090385538313876,0.01297798759578648
+text__service,0.002545192769156938,0.009523239325479679
+text__untrusted,0.002545192769156938,0.009523239325479677
+text__arbitrary,0.0,0.0
+text__apple macos,0.0,0.0
+text__apple,0.0,0.0
+text__apex one,0.0,0.0
 num__has_rce,0.0,0.0
-num__has_info_disclosure,0.0,0.0
-num__has_dos,0.0,0.0
-num__has_auth_bypass,0.0,0.0
-num__has_privilege_escalation,0.0,0.0
-num__has_out_of_bounds,0.0,0.0
-num__has_type_confusion,0.0,0.0
-text__ashlar vellum,0.0,0.0
-cat__vendor_norm_siemens,0.0,0.0
-text__acrobat,0.0,0.0
-text__acroform,0.0,0.0
-text__acroform use,0.0,0.0
-text__adobe,0.0,0.0
-text__adobe acrobat,0.0,0.0
-text__after,0.0,0.0
-text__after free,0.0,0.0
-cat__vendor_norm_trimble,0.0,0.0
-text__annotation,0.0,0.0
-text__annotation out,0.0,0.0
-text__annotation use,0.0,0.0
-text__apex,0.0,0.0
+num__has_injection,0.0,0.0
+num__has_sql,0.0,0.0
+num__has_xss,0.0,0.0
+num__has_overflow,0.0,0.0
+num__has_buffer,0.0,0.0
+num__has_heap,0.0,0.0
+num__has_use_after_free,0.0,0.0
+text__0day ashlar,0.0,0.0
+cat__vendor_norm_oracle,0.0,0.0
+num__published_year,0.0,0.0
+text__avalanche wlavalancheservice,0.0,0.0
+cat__vendor_norm_paessler,0.0,0.0
+text__automation ignition,0.0,0.0
+text__automation,0.0,0.0
+text__autodesk autocad,0.0,0.0
+text__autodesk,0.0,0.0
 text__apex central,0.0,0.0
+text__apex,0.0,0.0
+text__annotation out,0.0,0.0
+text__annotation,0.0,0.0
+text__after free,0.0,0.0
+text__after,0.0,0.0
+text__adobe,0.0,0.0
+text__acroform out,0.0,0.0
+text__acroform,0.0,0.0
+text__3dm file,0.0,0.0
+text__central cross,0.0,0.0
 text__ashlar,0.0,0.0
+text__catpart file,0.0,0.0
+text__catpart,0.0,0.0
+text__canon imageclass,0.0,0.0
+text__canon,0.0,0.0
+text__bypass vulnerability,0.0,0.0
+text__bypass,0.0,0.0
+text__buffer overflow,0.0,0.0
+text__buffer,0.0,0.0
+text__bounds write,0.0,0.0
+text__bounds read,0.0,0.0
+text__bounds,0.0,0.0
+text__based buffer,0.0,0.0
+text__based,0.0,0.0
+text__avalanche wlinforailservice,0.0,0.0
+text__dassault syst,0.0,0.0
+text__avalanche,0.0,0.0
+text__cx331adwe,0.0,0.0
+text__cross site,0.0,0.0
+text__cross,0.0,0.0
+text__credentials authentication,0.0,0.0
+text__credentials,0.0,0.0
+text__corruption remote,0.0,0.0
+text__corruption,0.0,0.0
+text__control,0.0,0.0
+text__code execution,0.0,0.0
+text__cobalt stp,0.0,0.0
+text__cobalt,0.0,0.0
+text__cgi,0.0,0.0
+text__centreon,0.0,0.0
+text__doc object,0.0,0.0
+text__doc,0.0,0.0
+text__central,0.0,0.0
+text__dir x3260,0.0,0.0
+text__dir,0.0,0.0
+text__deserialization of,0.0,0.0
+text__deserialization,0.0,0.0
+text__dereference,0.0,0.0
+text__denial of,0.0,0.0
+text__denial,0.0,0.0
+text__dcs 8300lhv2,0.0,0.0
+text__dcs,0.0,0.0
+text__data remote,0.0,0.0
+text__data,0.0,0.0
+text__file,0.0,0.0
+text__femap model,0.0,0.0
+text__dassault,0.0,0.0
+text__escalation vulnerability,0.0,0.0
+text__escalation,0.0,0.0
+text__emf file,0.0,0.0
+text__emf,0.0,0.0
+text__edrawings viewer,0.0,0.0
+text__edrawings sat,0.0,0.0
+text__edrawings ipt,0.0,0.0
+text__edrawings,0.0,0.0
+text__editor emf,0.0,0.0
+text__editor,0.0,0.0
+text__dwg,0.0,0.0
+text__improper input,0.0,0.0
+text__improper access,0.0,0.0
+text__imageclass,0.0,0.0
+text__ignition,0.0,0.0
+text__heap based,0.0,0.0
+text__heap,0.0,0.0
+text__free remote,0.0,0.0
+text__free,0.0,0.0
+text__foxit pdf,0.0,0.0
+text__foxit,0.0,0.0
+text__following local,0.0,0.0
+text__following,0.0,0.0
+text__flexlogger,0.0,0.0
+text__file upload,0.0,0.0
+text__file parsing,0.0,0.0
+text__kofax power,0.0,0.0
+text__kofax,0.0,0.0
+text__kernel,0.0,0.0
+text__jt file,0.0,0.0
+text__jt,0.0,0.0
+text__femap,0.0,0.0
+text__ivanti,0.0,0.0
+text__ipt file,0.0,0.0
+text__ipt,0.0,0.0
+text__integer,0.0,0.0
+text__input validation,0.0,0.0
+text__input,0.0,0.0
+text__injection remote,0.0,0.0
+text__injection,0.0,0.0
+text__inductive automation,0.0,0.0
+text__inductive,0.0,0.0
+text__mes,0.0,0.0
+text__memory corruption,0.0,0.0
+text__memory,0.0,0.0
+text__manager,0.0,0.0
+text__macos,0.0,0.0
+text__local privilege,0.0,0.0
+text__linux kernel,0.0,0.0
+text__imageclass mf753cdw,0.0,0.0
+text__link following,0.0,0.0
+text__link dir,0.0,0.0
+text__link dcs,0.0,0.0
+text__link,0.0,0.0
+text__lexmark cx331adwe,0.0,0.0
+text__lexmark,0.0,0.0
+text__labview vi,0.0,0.0
+text__labview,0.0,0.0
+text__of bounds,0.0,0.0
+text__object use,0.0,0.0
+text__object,0.0,0.0
+text__ni labview,0.0,0.0
+text__ni flexlogger,0.0,0.0
+text__ni,0.0,0.0
+text__model file,0.0,0.0
+text__ivanti avalanche,0.0,0.0
+text__missing authorization,0.0,0.0
+text__missing,0.0,0.0
+text__microsoft,0.0,0.0
+text__micro apex,0.0,0.0
+text__micro,0.0,0.0
+text__mf753cdw,0.0,0.0
+text__mes edrawings,0.0,0.0
+text__parsing heap,0.0,0.0
+text__oxps file,0.0,0.0
+text__oxps,0.0,0.0
+text__overflow remote,0.0,0.0
+text__overflow local,0.0,0.0
+text__overflow information,0.0,0.0
+text__overflow,0.0,0.0
+text__out of,0.0,0.0
+text__linux,0.0,0.0
+text__org server,0.0,0.0
+text__org,0.0,0.0
+text__oracle virtualbox,0.0,0.0
+text__oracle,0.0,0.0
+text__one,0.0,0.0
+text__of untrusted,0.0,0.0
+text__of service,0.0,0.0
+text__power pdf,0.0,0.0
+text__power,0.0,0.0
+text__pointer remote,0.0,0.0
+text__pointer dereference,0.0,0.0
+text__pointer,0.0,0.0
+text__pdf xchange,0.0,0.0
+text__pdf reader,0.0,0.0
+text__pdf pdf,0.0,0.0
+text__pdf oxps,0.0,0.0
+text__model,0.0,0.0
+text__pdf,0.0,0.0
+text__parsing use,0.0,0.0
+text__parsing uninitialized,0.0,0.0
+text__parsing stack,0.0,0.0
+text__parsing out,0.0,0.0
+text__parsing memory,0.0,0.0
+text__remote code,0.0,0.0
+text__arbitrary file,0.0,0.0
+text__reader doc,0.0,0.0
+text__reader annotation,0.0,0.0
+text__reader acroform,0.0,0.0
+text__reader,0.0,0.0
+text__read remote,0.0,0.0
+text__read information,0.0,0.0
+text__read,0.0,0.0
+text__pwn2own oracle,0.0,0.0
+text__out,0.0,0.0
+text__pwn2own canon,0.0,0.0
+text__prog cgi,0.0,0.0
+text__prog,0.0,0.0
+text__privilege escalation,0.0,0.0
+text__privilege,0.0,0.0
+text__site,0.0,0.0
+text__simcenter femap,0.0,0.0
+text__simcenter,0.0,0.0
+text__siemens simcenter,0.0,0.0
+text__siemens,0.0,0.0
+text__service vulnerability,0.0,0.0
+num__has_type_confusion,0.0,0.0
+text__security,0.0,0.0
+text__scripting remote,0.0,0.0
+text__scripting,0.0,0.0
+text__pdf file,0.0,0.0
+text__sat,0.0,0.0
+text__rights manager,0.0,0.0
+text__rights,0.0,0.0
+text__resource,0.0,0.0
+text__request,0.0,0.0
+text__stp,0.0,0.0
+text__stack based,0.0,0.0
+text__stack,0.0,0.0
+text__sql injection,0.0,0.0
+text__sql,0.0,0.0
+text__solarwinds access,0.0,0.0
+text__solarwinds,0.0,0.0
+text__sldprt file,0.0,0.0
+text__sldprt,0.0,0.0
+text__sldasm file,0.0,0.0
+text__sldasm,0.0,0.0
+text__pwn2own lexmark,0.0,0.0
+text__skp,0.0,0.0
+text__sketchup skp,0.0,0.0
+text__sketchup,0.0,0.0
+text__site scripting,0.0,0.0
+text__untrusted data,0.0,0.0
+text__access rights,0.0,0.0
+text__uninitialized variable,0.0,0.0
+text__uninitialized pointer,0.0,0.0
+text__uninitialized,0.0,0.0
+text__trimble sketchup,0.0,0.0
+text__trimble,0.0,0.0
+text__trend micro,0.0,0.0
+text__trend,0.0,0.0
+text__traversal remote,0.0,0.0
+text__traversal information,0.0,0.0
+text__sat file,0.0,0.0
+num__has_integer_overflow,0.0,0.0
+text__syst mes,0.0,0.0
+text__syst,0.0,0.0
+text__stp file,0.0,0.0
+text__wlinforailservice,0.0,0.0
+text__wlavalancheservice stack,0.0,0.0
+text__wlavalancheservice out,0.0,0.0
+text__wlavalancheservice directory,0.0,0.0
+text__wlavalancheservice,0.0,0.0
+text__virtualbox,0.0,0.0
+text__viewer,0.0,0.0
+text__vi file,0.0,0.0
+text__vi,0.0,0.0
+text__vellum cobalt,0.0,0.0
+text__vellum,0.0,0.0
+text__variable,0.0,0.0
+text__skp file,0.0,0.0
+text__use after,0.0,0.0
+text__use,0.0,0.0
+text__upload,0.0,0.0
+cat__vendor_norm_canon,0.0,0.0
+cat__vendor_norm_bentley,0.0,0.0
+cat__vendor_norm_autodesk,0.0,0.0
+cat__vendor_norm_ashlar-vellum,0.0,0.0
+cat__vendor_norm_arista,0.0,0.0
+cat__vendor_norm_apple,0.0,0.0
+cat__vendor_norm_adobe,0.0,0.0
+text__xps file,0.0,0.0
+text__xps,0.0,0.0
+text__xchange editor,0.0,0.0
+text__xchange,0.0,0.0
+text__x3260 prog,0.0,0.0
+text__x3260,0.0,0.0
+text__write remote,0.0,0.0
+text__write,0.0,0.0
+text__wlinforailservice heap,0.0,0.0
+cat__vendor_norm_x.org,0.0,0.0
+cat__vendor_norm_wireshark,0.0,0.0
+cat__vendor_norm_western digital,0.0,0.0
+cat__vendor_norm_kofax,0.0,0.0
+cat__vendor_norm_jetbrains,0.0,0.0
+cat__vendor_norm_ivanti,0.0,0.0
+cat__vendor_norm_inductive automation,0.0,0.0
+cat__vendor_norm_gstreamer,0.0,0.0
+cat__vendor_norm_google,0.0,0.0
+cat__vendor_norm_gitlab,0.0,0.0
+cat__vendor_norm_foxit,0.0,0.0
+cat__vendor_norm_flexera software,0.0,0.0
+cat__vendor_norm_eset,0.0,0.0
+cat__vendor_norm_dassault systèmes,0.0,0.0
+cat__vendor_norm_d-link,0.0,0.0
+cat__vendor_norm_centreon,0.0,0.0
 text__0day,0.0,0.0
-text__information,-0.015493101257477064,0.0041407054831482625
-text__information disclosure,-0.015493101257477064,0.0041407054831482625
-text__disclosure,-0.015493101257477064,0.0041407054831482625
-text__disclosure vulnerability,-0.015493101257477064,0.0041407054831482625
+num__has_out_of_bounds,0.0,0.0
+num__has_privilege_escalation,0.0,0.0
+num__has_auth_bypass,0.0,0.0
+num__has_dos,0.0,0.0
+cat__vendor_norm_wazuh,0.0,0.0
+cat__vendor_norm_trimble,0.0,0.0
+cat__vendor_norm_trend micro,0.0,0.0
+cat__vendor_norm_tp-link,0.0,0.0
+cat__vendor_norm_solarwinds,0.0,0.0
+cat__vendor_norm_softing,0.0,0.0
+cat__vendor_norm_siemens,0.0,0.0
+cat__vendor_norm_schneider electric,0.0,0.0
+cat__vendor_norm_sante,0.0,0.0
+cat__vendor_norm_progress software,0.0,0.0
+cat__vendor_norm_ni,0.0,0.0
+text__access control,0.0,0.0
+cat__vendor_norm_linux,0.0,0.0
+cat__vendor_norm_lexmark,0.0,0.0
+text__autocad stp,0.0,0.0
+text__autocad sldprt,0.0,0.0
+text__autocad sldasm,0.0,0.0
+text__autocad model,0.0,0.0
+text__autocad 3dm,0.0,0.0
+text__autocad,0.0,0.0
+text__authorization local,0.0,0.0
+text__authorization,0.0,0.0
+text__authentication bypass,0.0,0.0
+cat__vendor_norm_microsoft,0.0,0.0
+text__ashlar vellum,0.0,0.0
+text__3dm,0.0,0.0
+cat__vendor_norm_pdf-xchange,0.0,0.0
+text__validation,-0.0015018629277380401,0.018641361682078146
+text__access,-0.0018289737919113369,0.01113379657465754
